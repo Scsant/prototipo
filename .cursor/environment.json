@@ -1,0 +1,16 @@
+{
+  "name": "Transport Routing Software",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "npm run dev -- --host 0.0.0.0 --port 3000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Vite dev server",
+      "port": 3000
+    }
+  ]
+}
